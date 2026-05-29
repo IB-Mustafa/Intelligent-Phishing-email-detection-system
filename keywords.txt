@@ -1,0 +1,148 @@
+# PhishGuard AI — Keywords Configuration
+# Format: TIER|keyword_or_phrase
+# TIER 1 = Critical (weight 3) — almost always phishing
+# TIER 2 = High     (weight 2) — strong indicator
+# TIER 3 = Medium   (weight 1) — weak indicator, needs others
+#
+# Lines starting with # are comments. Blank lines ignored.
+
+# ── TIER 1: Critical ──────────────────────────────────────────────────────────
+TIER1|verify your account
+TIER1|confirm your identity
+TIER1|your account has been suspended
+TIER1|account suspended
+TIER1|verify your identity
+TIER1|validate your account
+TIER1|unusual sign-in activity
+TIER1|unauthorized access detected
+TIER1|your account will be closed
+TIER1|click here to restore
+TIER1|click here to verify
+TIER1|click here to confirm
+TIER1|click the link below to verify
+TIER1|enter your password
+TIER1|enter your credentials
+TIER1|confirm your password
+TIER1|provide your social security
+TIER1|provide your credit card
+TIER1|your paypal account
+TIER1|your apple id has been locked
+TIER1|your microsoft account
+TIER1|dear valued customer
+TIER1|dear account holder
+TIER1|login attempt was blocked
+TIER1|we have detected suspicious
+TIER1|security alert
+TIER1|action required immediately
+TIER1|immediate action required
+TIER1|failure to verify
+TIER1|you have won
+TIER1|congratulations you have been selected
+TIER1|claim your prize
+TIER1|wire transfer
+TIER1|bitcoin wallet
+TIER1|send us your bank details
+
+# ── TIER 2: High ─────────────────────────────────────────────────────────────
+TIER2|urgent
+TIER2|act now
+TIER2|limited time
+TIER2|expires soon
+TIER2|within 24 hours
+TIER2|within 48 hours
+TIER2|respond immediately
+TIER2|do not ignore
+TIER2|your account
+TIER2|suspended
+TIER2|restricted
+TIER2|deactivated
+TIER2|blocked
+TIER2|click now
+TIER2|click here
+TIER2|click below
+TIER2|click the link
+TIER2|follow this link
+TIER2|open the attachment
+TIER2|download attached
+TIER2|open attached file
+TIER2|verify now
+TIER2|confirm now
+TIER2|update your information
+TIER2|update your account
+TIER2|update billing
+TIER2|payment failed
+TIER2|payment declined
+TIER2|invoice attached
+TIER2|refund pending
+TIER2|password reset
+TIER2|reset your password
+TIER2|one-time password
+TIER2|otp code
+TIER2|two factor
+TIER2|sign in attempt
+TIER2|login attempt
+TIER2|unusual activity
+TIER2|suspicious activity
+TIER2|security notice
+TIER2|security update
+TIER2|bank account
+TIER2|credit card number
+TIER2|social security number
+TIER2|date of birth
+TIER2|personal information
+TIER2|free gift
+TIER2|you have been selected
+TIER2|lottery winner
+TIER2|inheritance
+TIER2|million dollars
+TIER2|prize money
+TIER2|dear friend
+TIER2|dearest
+TIER2|kindly
+TIER2|reconfirm
+
+# ── TIER 3: Medium ───────────────────────────────────────────────────────────
+TIER3|password
+TIER3|username
+TIER3|login
+TIER3|account
+TIER3|verify
+TIER3|confirm
+TIER3|update
+TIER3|alert
+TIER3|notice
+TIER3|important
+TIER3|required
+TIER3|immediately
+TIER3|failure
+TIER3|problem
+TIER3|issue
+TIER3|trouble
+TIER3|error
+TIER3|warning
+TIER3|notification
+TIER3|free
+TIER3|bonus
+TIER3|reward
+TIER3|offer
+TIER3|exclusive
+TIER3|limited
+TIER3|expires
+TIER3|deadline
+TIER3|overdue
+TIER3|unpaid
+TIER3|invoice
+TIER3|payment
+TIER3|transaction
+TIER3|refund
+TIER3|claim
+TIER3|prize
+TIER3|winner
+TIER3|selected
+TIER3|confidential
+TIER3|private
+TIER3|personal
+TIER3|sensitive
+TIER3|attachment
+TIER3|zip file
+TIER3|document attached
